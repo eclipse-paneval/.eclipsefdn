@@ -1,0 +1,12 @@
+local orgs = import 'vendor/otterdog-defaults/otterdog-defaults.libsonnet';
+
+orgs.newOrg('technology.paneval', 'eclipse-paneval') {
+  settings+: {   
+    name: "Eclipse PanEval project",
+  },
+  _repositories+:: [
+    orgs.newRepo('website') {
+      description: "PanEval project website",
+    },
+  ],
+}
