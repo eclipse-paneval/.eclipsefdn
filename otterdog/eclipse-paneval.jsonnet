@@ -8,5 +8,8 @@ orgs.newOrg('technology.paneval', 'eclipse-paneval') {
     orgs.newRepo('website') {
       description: "PanEval project website",
     },
+    orgs.newRepo('paneval') {
+      description: "Eclipse PanEval",
+    },
   ],
 }
