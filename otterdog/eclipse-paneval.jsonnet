@@ -11,5 +11,8 @@ orgs.newOrg('technology.paneval', 'eclipse-paneval') {
     orgs.newRepo('paneval') {
       description: "Eclipse PanEval",
     },
+    orgs.newRepo('paneval-platform') {
+      description: "Eclipse PanEval evaluation platform (web UI & services)",
+    },
   ],
 }
