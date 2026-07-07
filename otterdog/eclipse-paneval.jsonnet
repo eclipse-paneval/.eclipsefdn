@@ -11,6 +11,9 @@ orgs.newOrg('technology.paneval', 'eclipse-paneval') {
     orgs.newRepo('paneval') {
       description: "Eclipse PanEval",
     },
+    orgs.newRepo('paneval-platform') {
+      description: "Eclipse PanEval evaluation platform (web UI & services)",
+    },
   ],
 } + {
   # snippet added due to 'https://github.com/EclipseFdn/otterdog-configs/blob/main/blueprints/add-dot-github-repo.yml'
